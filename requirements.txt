@@ -1,7 +1,5 @@
 streamlit
 opencv-python-headless
 mediapipe
-pyautogui
-pycaw
 comtypes
-screen-brightness-control
+
